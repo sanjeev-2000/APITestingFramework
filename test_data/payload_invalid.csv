@@ -1,0 +1,11 @@
+loan_amount,income,credit_score,age,type,msg
+20000,150000,820,"Twenty","float_parsing","Input should be a valid number, unable to parse string as a number"
+20000,150000,"Five Hundred",20,"float_parsing","Input should be a valid number, unable to parse string as a number"
+20000,"Twenty Two Thousand",820,"Twenty","float_parsing","Input should be a valid number, unable to parse string as a number"
+"Ten Thousand",150000,820,"Twenty","float_parsing","Input should be a valid number, unable to parse string as a number"
+20000,150000,820,-10,"greater_than_equal","Input should be greater than or equal to 18"
+20000,-150000,820,20,"greater_than","Input should be greater than 0"
+-20000,150000,820,20,"greater_than","Input should be greater than 0"
+20000,150000,200,20,"greater_than_equal","Input should be greater than or equal to 300"
+20000,150000,1000,20,"less_than_equal","Input should be less than or equal to 850"
+"20000$","150000$","200%","20#","float_parsing","Input should be a valid number, unable to parse string as a number"
